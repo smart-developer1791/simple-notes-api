@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+python-multipart
+pydantic
+slowapi
+jinja2>=3.0
